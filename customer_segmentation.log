@@ -1,0 +1,24 @@
+2026-02-14 17:18:12,177 - INFO - >>> Project Started: Customer Segmentation Pipeline
+2026-02-14 17:18:17,394 - INFO - Data Loaded Successfully
+2026-02-14 17:18:18,412 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:18:18,440 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:18:22,844 - INFO - K-Means Clustering Complete
+2026-02-14 17:18:51,225 - INFO - >>> Project Started: Customer Segmentation Pipeline
+2026-02-14 17:18:52,721 - INFO - Data Loaded Successfully
+2026-02-14 17:18:53,266 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:18:53,272 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:18:55,890 - INFO - K-Means Clustering Complete
+2026-02-14 17:30:29,043 - INFO - >>> Project Started: Customer Segmentation Pipeline
+2026-02-14 17:30:40,067 - INFO - Data Loaded Successfully
+2026-02-14 17:30:54,934 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:30:54,947 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:31:35,623 - INFO - K-Means Clustering Complete
+2026-02-14 17:33:45,080 - INFO - Model Training Complete
+2026-02-14 17:34:00,302 - INFO - Pipeline Finished Successfully
+2026-02-14 17:34:37,089 - INFO - >>> Project Started: Customer Segmentation Pipeline
+2026-02-14 17:34:46,432 - INFO - Data Loaded Successfully
+2026-02-14 17:34:46,936 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:34:46,949 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-14 17:34:52,009 - INFO - K-Means Clustering Complete
+2026-02-14 17:34:56,400 - INFO - Model Training Complete
+2026-02-14 17:34:56,953 - INFO - Pipeline Finished Successfully
